@@ -32,6 +32,8 @@ WALL = 35  # ord('#')
 
 def solve_maze(grid, width, start, goal):
     """BFS distance from start to goal on the padded grid, or -1."""
+    if start < 0 or goal < 0:
+        return -1
     if start == goal:
         return 0
     dist = [-1] * len(grid)
